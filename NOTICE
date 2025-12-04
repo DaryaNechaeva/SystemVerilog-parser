@@ -1,0 +1,11 @@
+SystemVerilog-parser - SystemVerilog Parser
+Copyright (c) 2024 Darya Nechaeva
+
+This product includes software developed by:
+
+- The ANTLR Project (https://www.antlr.org/)
+  Copyright (c) 2012-2022 The ANTLR Project
+  Used under BSD 3-Clause License
+  See licenses/ANTLR4-LICENSE for full license text
+
+This project is not endorsed by or affiliated with The ANTLR Project.
